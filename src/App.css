@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  flex-direction: column;
+  margin: 0 auto;
+}
+
+.container h2 {
+  font-size: 3rem;
+}
+
+.container-shopping-list {
+  font-size: 1.2rem;
+  margin: 10px;
+}
+
+button {
+  background-color: #151515;
+  color: #fff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+}
